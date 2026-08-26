@@ -2,6 +2,11 @@
 
 A dependency-free personal CV site built with raw HTML, CSS, and JavaScript. The site is ready to publish from this folder.
 
+## Note
+
+GitHub student package allows free domain names - use it to have a professional resume.
+Vercel has cheap paid ones.
+
 ## Before you publish
 
 You need a GitHub account, a Vercel account, [Git for Windows](https://git-scm.com/download/win) installed, and a text editor. We recommend [Visual Studio Code](https://code.visualstudio.com/download). You do **not** need the GitHub or Vercel command-line tools.
